@@ -1,0 +1,10 @@
+# Core (required)
+scapy>=2.5.0
+rich>=13.0.0
+pycryptodome>=3.19.0
+
+# Optional: system-level tools (detected automatically)
+# - aircrack-ng suite  (sudo apt install aircrack-ng)
+# - hashcat            (sudo apt install hashcat)
+# - hcxtools           (sudo apt install hcxtools)
+# - reaver             (sudo apt install reaver)
